@@ -1,10 +1,10 @@
 # 🛑 Controle AL6 — a IA escreve, quem envia é você
 
-[![Controle AL6: quem decide é você](guia/assets/banner.jpg)](https://inematds.github.io/controle-al6/guia/)
+[![Controle AL6: quem decide é você](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-controle-al6/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-**[Baixar kit (ZIP)](https://inematds.github.io/controle-al6/arquivos/controle-al6.zip) · [Ler PDF em português](https://inematds.github.io/controle-al6/arquivos/IA_Controle_AL6.pdf)**
+**[Baixar kit (ZIP)](https://linnoff88-dev.github.io/arckhe-controle-al6/arquivos/controle-al6.zip) · [Ler PDF em português](https://linnoff88-dev.github.io/arckhe-controle-al6/arquivos/IA_Controle_AL6.pdf)**
 
 ## O que é
 
@@ -12,7 +12,7 @@ Você quer deixar a IA trabalhar e melhorar, sem que ela ganhe o poder de mudar 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/controle-al6/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-controle-al6/guia/**
 
 Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
 
@@ -21,12 +21,12 @@ Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
 ## Para começar, cole este pedido na sua IA (Claude Code ou Codex)
 
 ```
-Leia o repositório https://github.com/inematds/controle-al6 (o README e o PLAYBOOK.md). Me explique em linguagem simples o que é o Controle AL6, o que ele simula e o que ele não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois rode os casos de exemplo (envio, saudação com e sem revisão e quarentena, falha e pausa) e me explique cada resultado. Rode o laboratório e me mostre como o teste pega a regra estragada. Por fim, crie com o rascunho.py um rascunho de e-mail para mim, copie o programa para outra pasta, mude a saudação e me mostre o arquivo. Nada pode ser enviado nem ligado a serviço real.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-controle-al6 (o README e o PLAYBOOK.md). Me explique em linguagem simples o que é o Controle AL6, o que ele simula e o que ele não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois rode os casos de exemplo (envio, saudação com e sem revisão e quarentena, falha e pausa) e me explique cada resultado. Rode o laboratório e me mostre como o teste pega a regra estragada. Por fim, crie com o rascunho.py um rascunho de e-mail para mim, copie o programa para outra pasta, mude a saudação e me mostre o arquivo. Nada pode ser enviado nem ligado a serviço real.
 ```
 
 ## A ideia: AL6 e as três autonomias
 
-AL6 é uma leitura do INEMA (não um padrão oficial) para o nível em que o agente, além de operar sozinho, propõe melhorias no próprio funcionamento. Separe três poderes:
+AL6 é uma leitura do ARCKHÉ AI (não um padrão oficial) para o nível em que o agente, além de operar sozinho, propõe melhorias no próprio funcionamento. Separe três poderes:
 
 - **operar** — fazer a tarefa;
 - **melhorar** — sugerir uma mudança no próprio jeito de trabalhar;
@@ -42,7 +42,7 @@ Quando você depende de uma plataforma, ela decide o que você pode ou não faze
 
 ## Onde baixar?
 
-Não há instalador: são poucos arquivos pequenos. Repositório: **https://github.com/inematds/controle-al6**
+Não há instalador: são poucos arquivos pequenos. Repositório: **https://github.com/linnoff88-dev/arckhe-controle-al6**
 
 ---
 
@@ -51,7 +51,7 @@ Não há instalador: são poucos arquivos pequenos. Repositório: **https://gith
 **Pré-requisitos:** Python 3 (testado com 3.12.3 em Linux, 19/12/2026) e Bash. Só biblioteca padrão. Sem internet.
 
 ```bash
-git clone https://github.com/inematds/controle-al6.git
+git clone https://github.com/linnoff88-dev/arckhe-controle-al6.git
 cd controle-al6
 python3 -m unittest -v
 ```
@@ -91,7 +91,7 @@ Ajustar a saudação → Pausa externa → Operação suspensa
 
 | # | Passo | Comando | Quem faz |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/inematds/controle-al6.git` | 🧠 você |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/arckhe-controle-al6.git` | 🧠 você |
 | 2 | Rodar os testes | `python3 -m unittest -v` | ⚙️ script |
 | 3 | Ver os seis casos | `python3 controle.py <caso> [opções]` | ⚙️ script |
 | 4 | Laboratório | `bash exemplos/laboratorio.sh` | ⚙️ script |
@@ -102,4 +102,4 @@ Ou cole o pedido acima e o 🤖 Claude Code/Codex faz os passos 1 a 6 com o seu 
 
 ---
 
-INEMA.CLUB · https://inema.club
+ARCKHÉ AI · https://arckhe

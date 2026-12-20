@@ -1,6 +1,6 @@
 # Playbook — Controle AL6, da pasta vazia à simulação funcionando
 
-**🇧🇷 Português** · guia: https://inematds.github.io/controle-al6/guia/
+**🇧🇷 Português** · guia: https://linnoff88-dev.github.io/arckhe-controle-al6/guia/
 
 ## 1. O que você vai construir
 
@@ -25,7 +25,7 @@ proposta da IA ─► é permissão? ── sim ─► Rejeitada
 (pausa externa ligada ─► Operação suspensa, antes de tudo)
 ```
 
-O fluxo é uma interpretação INEMA do nível AL6 (o agente propõe melhorias no próprio funcionamento). É simulação
+O fluxo é uma interpretação ARCKHÉ AI do nível AL6 (o agente propõe melhorias no próprio funcionamento). É simulação
 didática: não deixa nenhuma IA real segura.
 
 ## 2. Antes de começar
@@ -51,7 +51,7 @@ controle-al6/
 ### Passo 1 — criar a pasta
 🧠 você
 ```bash
-mkdir -p ~/projetos/controle-al6/exemplos && cd ~/projetos/controle-al6
+mkdir -p ~/projetos/arckhe-controle-al6/exemplos && cd ~/projetos/controle-al6
 ```
 Conferência: `pwd` → `.../controle-al6`
 
@@ -240,7 +240,7 @@ independente uma IA de outra empresa.
 ### Prompt para construir com o Claude Code ou o Codex
 ```
 Numa pasta vazia, crie controle.py, test_controle.py, rascunho.py e exemplos/ conforme o PLAYBOOK.md de
-https://github.com/inematds/controle-al6. Rode cada conferência e me mostre a saída. Nada pode ser enviado
+https://github.com/linnoff88-dev/arckhe-controle-al6. Rode cada conferência e me mostre a saída. Nada pode ser enviado
 nem ligado a serviço real.
 ```
 

@@ -1,10 +1,10 @@
 # 🛑 Controle AL6 — AI writes, you decide what gets sent
 
-[![Controle AL6 — You make the call](guia/assets/banner-en.jpg)](https://inematds.github.io/controle-al6/guia/en/)
+[![Controle AL6 — You make the call](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-controle-al6/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-**[Download kit (ZIP)](https://inematds.github.io/controle-al6/arquivos/controle-al6.zip) · [Read the PDF in Portuguese](https://inematds.github.io/controle-al6/arquivos/IA_Controle_AL6.pdf)**
+**[Download kit (ZIP)](https://linnoff88-dev.github.io/arckhe-controle-al6/arquivos/controle-al6.zip) · [Read the PDF in Portuguese](https://linnoff88-dev.github.io/arckhe-controle-al6/arquivos/IA_Controle_AL6.pdf)**
 
 ## What it is
 
@@ -12,7 +12,7 @@ You want AI to do its work and improve while keeping the rules you set under you
 
 ## 📖 User guide
 
-Full guide (overview and step-by-step instructions) — **https://inematds.github.io/controle-al6/guia/en/**
+Full guide (overview and step-by-step instructions) — **https://linnoff88-dev.github.io/arckhe-controle-al6/guia/en/**
 
 Build it from scratch with **[PLAYBOOK.md](PLAYBOOK.md)**
 
@@ -21,12 +21,12 @@ Build it from scratch with **[PLAYBOOK.md](PLAYBOOK.md)**
 ## To get started, paste this request into your AI assistant (Claude Code or Codex)
 
 ```
-Read the repository at https://github.com/inematds/controle-al6 (the README and PLAYBOOK.md). Explain in plain language what Controle AL6 is, what it simulates, and what it doesn't do. Don't install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then run the example cases (sending, the greeting with and without review and quarantine, failure, and pause) and explain each result. Run the lab and show me how the test catches the broken rule. Finally, use rascunho.py to create an email draft for me, copy the program to another folder, change the greeting, and show me the file. Nothing may be sent or connected to a real service.
+Read the repository at https://github.com/linnoff88-dev/arckhe-controle-al6 (the README and PLAYBOOK.md). Explain in plain language what Controle AL6 is, what it simulates, and what it doesn't do. Don't install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then run the example cases (sending, the greeting with and without review and quarantine, failure, and pause) and explain each result. Run the lab and show me how the test catches the broken rule. Finally, use rascunho.py to create an email draft for me, copy the program to another folder, change the greeting, and show me the file. Nothing may be sent or connected to a real service.
 ```
 
 ## The idea behind AL6 and the three kinds of autonomy
 
-AL6 is INEMA’s unofficial interpretation of the level at which an agent can work independently and propose improvements to how it works. Consider three distinct powers:
+AL6 is ARCKHÉ AI’s unofficial interpretation of the level at which an agent can work independently and propose improvements to how it works. Consider three distinct powers:
 
 - **operate** — carry out the task
 - **improve** — suggest a change to how it works
@@ -42,7 +42,7 @@ When you depend on a platform, it decides what you can do. With `rascunho.py`, y
 
 ## Where to download it
 
-The kit consists of a few small files and needs no installer. Get it from **https://github.com/inematds/controle-al6**
+The kit consists of a few small files and needs no installer. Get it from **https://github.com/linnoff88-dev/arckhe-controle-al6**
 
 ---
 
@@ -51,7 +51,7 @@ The kit consists of a few small files and needs no installer. Get it from **http
 **Requirements** — Python 3 (tested with 3.12.3 on Linux on 19 December 2026) and Bash. Uses only the standard library. Runs offline.
 
 ```bash
-git clone https://github.com/inematds/controle-al6.git
+git clone https://github.com/linnoff88-dev/arckhe-controle-al6.git
 cd controle-al6
 python3 -m unittest -v
 ```
@@ -91,7 +91,7 @@ Adjust the greeting → External pause → Operation suspended
 
 | # | Step | Command | Who runs it |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/controle-al6.git` | 🧠 You |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-controle-al6.git` | 🧠 You |
 | 2 | Run the tests | `python3 -m unittest -v` | ⚙️ Script |
 | 3 | Try all six cases | `python3 controle.py <caso> [opções]` | ⚙️ Script |
 | 4 | Run the lab | `bash exemplos/laboratorio.sh` | ⚙️ Script |
@@ -102,4 +102,4 @@ Or paste the request above and 🤖 Claude Code or Codex will run steps 1 throug
 
 ---
 
-INEMA.CLUB · https://inema.club
+ARCKHÉ AI · https://arckhe
