@@ -102,4 +102,4 @@ Ou cole o pedido acima e o 🤖 Claude Code/Codex faz os passos 1 a 6 com o seu 
 
 ---
 
-ARCKHÉ AI · https://arckhe
+ARCKHÉ AI · https://github.com/linnoff88-dev/arckhe-controle-al6
